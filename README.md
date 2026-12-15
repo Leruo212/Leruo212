@@ -5,6 +5,8 @@
 
 **中文** · [English](README.en.md) · [联系我](mailto:m4rh0zen@foxmail.com)
 
+**正在寻找实习机会**：关注 AI 应用、机器学习和大模型评测，重庆或远程均可。
+
 我是 **M1r4th0R**，做机器学习和 AI 应用，曾在京东方 B8 参与缺陷检测和良率分析。我用 Python 和 PyTorch 做模型实验，也用 JavaScript 写日常工具。
 
 ## 实用工具

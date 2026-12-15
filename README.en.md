@@ -5,6 +5,8 @@
 
 [中文](README.md) · **English** · [Email me](mailto:m4rh0zen@foxmail.com)
 
+**Currently looking for internship opportunities** in AI applications, machine learning and LLM evaluation; open to roles in Chongqing or remote.
+
 I'm **M1r4th0R**. I work on machine learning and AI applications. At BOE's B8 plant, I worked on defect detection and yield analysis. I use Python and PyTorch for experiments and JavaScript for everyday tools.
 
 ## Practical tools
