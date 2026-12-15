@@ -1,65 +1,36 @@
-# M1r4th0R
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ridge-dark.png">
+  <img src="assets/ridge.png" width="100%" alt="M1r4th0R · 机器学习与 AI 应用">
+</picture>
 
-做算法与 AI 应用，主要用 Python、PyTorch 和 JavaScript。这里放模型实验，也放一些自己会用的小工具。
+**中文** · [English](README.en.md) · [联系我](mailto:m4rh0zen@foxmail.com)
 
-[![中文](https://img.shields.io/badge/语言-中文-0969DA?style=flat-square)](README.md)
-[![English](https://img.shields.io/badge/Language-English-57606A?style=flat-square)](README.en.md)
-[![邮件联系](https://img.shields.io/badge/Email-联系我-0969DA?style=flat-square)](mailto:m4rh0zen@foxmail.com)
+我是 **M1r4th0R**，做机器学习和 AI 应用，曾在京东方 B8 参与缺陷检测和良率分析。平时用 Python 和 PyTorch 做实验，也用 JavaScript 写些自己用得上的工具。
 
-![M1r4th0R，算法与 AI 应用](assets/banner.svg)
+## 我做的工具
 
-2026 年在京东方 B8 参与缺陷检测与良率分析。做项目时，我比较在意两件事：结果有没有可靠的对照，以及别人能不能把它跑起来。
+**[EV Range](https://github.com/Leruo212/ev-range-agent) · 上山要多用几度电？**
 
-## 模型实验
+从重庆渝北开电车去仙女山，全程近 200 公里，大部分爬升都在最后 30 公里。我把沿途海拔画成曲线，用它估算出这趟路爬坡要多用 **10.6 度电**，下坡能回收 **1.4 度**。
 
-### [stock-quant-agent](https://github.com/Leruo212/stock-quant-agent)
+[换条路线试试](https://leruo212.github.io/ev-range-agent/) · [看海拔曲线](https://github.com/Leruo212/ev-range-agent/blob/main/docs/screenshot-elevation.png)
 
-A 股日频量化研究，包含 CNN-LSTM-Attention 模型、回测和大模型预测台账。仓库保留了模型接近随机水平的结果，也比较了策略、指数和等权持有，方便检查收益到底从哪里来。
+**[Excel Merge Audit](https://github.com/Leruo212/excel-merge-audit) · 合表后少了 13 行？**
 
-[在线演示](https://leruo212.github.io/stock-quant-agent/) · [实验结果](https://github.com/Leruo212/stock-quant-agent#结果)
+十份模拟订单表共 125 行，合并后只有 112 行计入汇总。剩下的 13 行里，3 行重复，10 行待复核。点开核对报告，能查到每一行的来源文件、工作表和行号。
 
-![量化研究工作台：回测曲线与基准对照](assets/projects/stock-quant-agent.png)
+[看核对报告](https://github.com/Leruo212/excel-merge-audit/blob/main/assets/report-desktop.png) · [下载示例工作簿](https://github.com/Leruo212/excel-merge-audit/raw/main/demo/output/summary.xlsx)
 
-### [dna-ssl-project](https://github.com/Leruo212/dna-ssl-project)
+**[ScreenShare](https://github.com/Leruo212/screenshare-p2p) · 用链接共享屏幕**
 
-用掩码重构预训练 CNN 编码器，再冻结编码器，训练 MLP 分类头区分四个物种。当前实验验证准确率为 68.25%；训练日志、特征可视化，以及分类头曾停在随机水平的排查过程都在仓库里。
+朋友问我某一步怎么操作，我发个房间链接就能在浏览器里演示。两端通过 WebRTC 优先直连，连不上时尝试中继。
 
-[实验与复盘](https://github.com/Leruo212/dna-ssl-project#复盘分类头为什么停在随机水平)
+[打开共享工具](https://leruo212.github.io/screenshare-p2p/screenshare.html)
 
-![DNA 实验：训练曲线与序列表征可视化](assets/projects/dna-ssl-project.png)
+## 实验笔记
 
-## 应用与小工具
+**[DNA 序列分类](https://github.com/Leruo212/dna-ssl-project)** · 四分类准确率一直在 25% 附近徘徊。用同一批特征跑逻辑回归却能达到 43.89%，于是我回头检查分类头的训练过程。调整后，模型在模拟序列上的单次验证准确率为 **68.25%**。
 
-### [ev-range-agent](https://github.com/Leruo212/ev-range-agent)
+**[A 股涨跌预测](https://github.com/Leruo212/stock-quant-agent)** · 模型在样本外猜对了 **49.74%**，和每天都猜涨一样。我把这个结果和策略回测放在一起，看看光是持有股票能解释多少收益。[查看回测](https://leruo212.github.io/stock-quant-agent/)
 
-输入车型和路线，结合海拔、天气与载重估算能耗，分开计算爬坡消耗和下坡回收。支持多车对比、分享行程参数和打印报告；对话功能可选。结果用于行程参考，模型参数和数据局限在 README 中说明。
-
-[在线使用](https://leruo212.github.io/ev-range-agent/)
-
-### [screenshare-p2p](https://github.com/Leruo212/screenshare-p2p)
-
-给朋友发一条房间链接，在浏览器里共享屏幕。用 WebRTC 和 PeerJS，静态托管，无需自建后端；依赖公共信令服务，无法直连时会尝试 TURN 中继。
-
-[打开工具](https://leruo212.github.io/screenshare-p2p/screenshare.html)
-
-### [boe-growth-agent](https://github.com/Leruo212/boe-growth-agent)
-
-一个工作记录与总结的对话界面原型，用 React、Express 和 Coze API 搭建。未配置 API 时可以看演示流程；看板是示例数据，尚未实现工作日志持久化。
-
-### [chinese-relative-title-calculator](https://github.com/Leruo212/chinese-relative-title-calculator)
-
-查亲戚该怎么称呼的本地网页工具。可以逐步选关系、查反向称呼，也能按辈分浏览。Python 标准库实现；超出内置关系表的路径会返回未知。
-
-## 常用技术
-
-- **模型与数据**：Python、PyTorch、CNN、自监督学习。
-- **实验评估**：基准对照、回测、特征可视化、预测记录。
-- **应用开发**：JavaScript、React、Node.js、模型工具调用。
-
-这些仓库包含研究实验和应用原型，具体结果与限制见各项目 README。
-
-## 联系
-
-[![邮件联系：m4rh0zen@foxmail.com](https://img.shields.io/badge/Email-m4rh0zen%40foxmail.com-0969DA?style=flat-square)](mailto:m4rh0zen@foxmail.com)
-
-<!-- Owner: Leruo212. Reviewed: 2026-11-25. Review when a featured project, role, demo URL, or contact changes. -->
+还有两个小项目：[中文亲戚称呼计算器](https://github.com/Leruo212/chinese-relative-title-calculator) 和 [工作记录对话原型](https://github.com/Leruo212/boe-growth-agent)。
