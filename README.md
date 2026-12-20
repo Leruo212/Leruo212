@@ -3,11 +3,11 @@
   <img src="assets/ridge.png" width="100%" alt="M1r4th0R · 机器学习与 AI 应用">
 </picture>
 
-**中文** · [English](README.en.md) · [联系我](mailto:m4rh0zen@foxmail.com)
+**中文** · [English](README.en.md) · [在线作品集](https://leruo212.github.io/portfolio/) · [联系我](mailto:m4rh0zen@foxmail.com)
 
-**正在寻找实习机会**：关注 AI 应用、机器学习和大模型评测，重庆或远程均可。
+**正在寻找实习机会**：关注 AI 应用、Agent 工程和大模型评测，重庆或远程均可。
 
-我是 **M1r4th0R**，做机器学习和 AI 应用，曾在京东方 B8 参与缺陷检测和良率分析。我用 Python 和 PyTorch 做模型实验，也用 JavaScript 写日常工具。
+我是 **M1r4th0R（马昊然）**，做机器学习、AI 应用和工程工具，曾在京东方 B8 参与缺陷检测与良率分析。我习惯从可验证的输入、输出和基线开始，再把原型做成别人能运行的东西。精选项目和在线演示放在[作品集](https://leruo212.github.io/portfolio/)。
 
 ## 实用工具
 
@@ -38,3 +38,7 @@
 - [ScreenShare](https://github.com/Leruo212/screenshare-p2p) · 发个链接给朋友，在浏览器里演示操作。[打开工具](https://leruo212.github.io/screenshare-p2p/screenshare.html)
 - [中文亲戚称呼计算器](https://github.com/Leruo212/chinese-relative-title-calculator) · 选「父亲 → 哥哥」，就能查到「大伯」或「伯父」。
 - [工作记录助手](https://github.com/Leruo212/boe-growth-agent) · 用对话整理工作周报的个人原型，刷新页面后不保留聊天记录。
+
+## 联系
+
+如果你正在找 AI 应用、Agent 或模型评测方向的实习生，欢迎通过 [m4rh0zen@foxmail.com](mailto:m4rh0zen@foxmail.com) 联系我。

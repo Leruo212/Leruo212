@@ -3,11 +3,11 @@
   <img src="assets/ridge.png" width="100%" alt="M1r4th0R · Machine learning and AI apps">
 </picture>
 
-[中文](README.md) · **English** · [Email me](mailto:m4rh0zen@foxmail.com)
+[中文](README.md) · **English** · [Portfolio](https://leruo212.github.io/portfolio/) · [Email me](mailto:m4rh0zen@foxmail.com)
 
-**Currently looking for internship opportunities** in AI applications, machine learning and LLM evaluation; open to roles in Chongqing or remote.
+**Currently looking for an internship** in AI applications, agent engineering or LLM evaluation; open to roles in Chongqing or remote.
 
-I'm **M1r4th0R**. I work on machine learning and AI applications. At BOE's B8 plant, I worked on defect detection and yield analysis. I use Python and PyTorch for experiments and JavaScript for everyday tools.
+I'm **M1r4th0R (Haoran Ma)**. I build machine-learning experiments, AI applications and practical engineering tools. At BOE's B8 plant, I worked on defect detection and yield analysis. I start with testable inputs, outputs and baselines, then make the result runnable for someone else. Selected work and live demos are on my [portfolio](https://leruo212.github.io/portfolio/).
 
 ## Practical tools
 
@@ -38,3 +38,7 @@ In a 2023–2024 backtest, a momentum strategy beat the CSI 300. Buying equal am
 - [ScreenShare](https://github.com/Leruo212/screenshare-p2p) · Send a friend a link and walk them through a task in the browser. [Open the app](https://leruo212.github.io/screenshare-p2p/screenshare.html)
 - [Chinese kinship calculator](https://github.com/Leruo212/chinese-relative-title-calculator) · Choose “father → older brother” to find the Chinese terms 大伯 and 伯父.
 - [Work journal](https://github.com/Leruo212/boe-growth-agent) · A personal chat prototype for drafting weekly updates. Refreshing the page clears the conversation.
+
+## Contact
+
+If you are hiring for an internship in AI applications, agents or model evaluation, email [m4rh0zen@foxmail.com](mailto:m4rh0zen@foxmail.com).
